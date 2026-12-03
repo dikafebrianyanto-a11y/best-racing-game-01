@@ -1,8 +1,8 @@
 # Senja Balap — Sunset Circuit Racing
 
-[![rank](https://make.fun/api/rank/dikafebrianyanto-a11y/best-racing-game-01)](https://make.fun/c/best-racing-game-20261202-2000)
-[![reward](https://make.fun/api/reward/dikafebrianyanto-a11y/best-racing-game-01)](https://make.fun/c/best-racing-game-20261202-2000)
-[![make.fun](https://make.fun/api/badge/dikafebrianyanto-a11y/best-racing-game-01)](https://make.fun/c/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/dikafebrianyanto-a11y/best-racing-game-01/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/dikafebrianyanto-a11y/best-racing-game-01/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 A complete, original 2D top-down racing game for the make.fun
 **best-racing-game-20261202-2000** bounty. No commercial names, art or music:
